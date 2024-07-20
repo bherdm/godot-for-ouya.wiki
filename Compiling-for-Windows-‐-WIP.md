@@ -1,5 +1,3 @@
-# Compiling for Windows - WORK IN PROGRESS
-
 ### Requirements
 ------------
 
