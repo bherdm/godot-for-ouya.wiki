@@ -13,7 +13,8 @@ https://dl.google.com/android/repository/commandlinetools-win-9123335_latest.zip
 
 ##### Visual Studio Community 2022
 
-https://visualstudio.microsoft.com/vs/community/ Select C++/CLI support for latest build tools
+https://visualstudio.microsoft.com/vs/community/
+- From the *Workloads* tab, select Desktop development with C++. Include the optional component C++/CLI support for build tools.
 
 ##### Python 2.7.18 32-bit
 
