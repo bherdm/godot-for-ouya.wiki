@@ -1,6 +1,6 @@
 ## Requirements
 
-For compiling the Godot-for-OUYA editor and Android template APKs on Windows.
+Compiling the Godot-for-OUYA editor and Android template APKs on Windows.
 
 <details> 
   <summary>All Downloads</summary>
