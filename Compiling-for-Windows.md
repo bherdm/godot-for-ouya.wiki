@@ -64,10 +64,6 @@ Accept the licenses.
 ./sdkmanager --licenses
 ```
 
-https://dl.google.com/android/repository/commandlinetools-win-9123335_latest.zip
-
-    Extract contents to /wherever/Android/sdk/cmdline-tools/latest
-
 ### Visual Studio Community 2022
 
 From the Visual Studio Instaler, select the "Desktop development with C++" workload.
