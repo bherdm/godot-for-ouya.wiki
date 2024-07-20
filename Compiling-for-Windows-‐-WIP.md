@@ -11,9 +11,9 @@ https://adoptium.net/temurin/releases/?os=windows&version=8
 
 https://dl.google.com/android/repository/commandlinetools-win-9123335_latest.zip
 
-##### Visual Studio Community 2015
+##### Visual Studio Community 2022
 
-https://go.microsoft.com/fwlink/?LinkId=615448
+https://visualstudio.microsoft.com/vs/community/ Select C++/CLI support for latest build tools
 
 ##### Python 2.7.18 32-bit
 
