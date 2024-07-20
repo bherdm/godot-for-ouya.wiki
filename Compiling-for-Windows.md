@@ -66,7 +66,7 @@ Accept the licenses.
 
 ### Visual Studio Community 2022
 
-From the Visual Studio Instaler, select the "Desktop development with C++" workload.
+From the Visual Studio Installer, select the "Desktop development with C++" workload.
 
 In the right panel, also check the optional component "MSVC v140 - VS 2015 C++ build tools"
 
@@ -94,7 +94,7 @@ From the Windows Start Menu, search "env" and open the result titled "Edit the s
 
 Click the Environment Variables button.
 
-Add these variables the user variables:
+Add these variables to the user variables:
 
 - ANDROID_JAVA_HOME=/path/to/java 8/Home
 - ANDROID_HOME=/path/to/sdk/root
