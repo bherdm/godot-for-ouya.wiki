@@ -4,32 +4,26 @@ Compiling the Godot-for-OUYA editor and Android template APKs on Windows.
 
 <details> 
   <summary>All Downloads</summary>
-OpenJDK 8
+OpenJDK 8<br>
+<https://adoptium.net/temurin/releases/?os=windows&version=8>
 
-https://adoptium.net/temurin/releases/?os=windows&version=8
-
-Android SDK Command Line Tools v8.0
-
+Android SDK Command Line Tools v8.0<br>
 https://dl.google.com/android/repository/commandlinetools-win-9123335_latest.zip
 
-Visual Studio Community 2022
-
+Visual Studio Community 2022<br>
 https://visualstudio.microsoft.com/vs/community/
 
-Python 2.7.18 32-bit
-
+Python 2.7.18 32-bit<br>
 https://www.python.org/downloads/release/python-2718/
 
-Pywin32 Python Extension (pywin32-221.win32-py2.7.exe)
-
+Pywin32 Python Extension<br>
+(pywin32-221.win32-py2.7.exe)<br>
 https://sourceforge.net/projects/pywin32/files/pywin32/Build%20221/
 
-SCons 2.5.1
-
+SCons 2.5.1<br>
 https://sourceforge.net/projects/scons/files/scons/2.5.1/scons-2.5.1.zip/download
 
-Godot-for-OUYA Source
-
+Godot-for-OUYA Source<br>
 https://github.com/bherdm/godot-for-ouya.git
 </details>
 
@@ -74,7 +68,9 @@ In the right panel, also check the optional component "MSVC v140 - VS 2015 C++ b
 
 Allow the installer to add Python to the environment path.
 
-### Pywin32 Python Extension (pywin32-221.win32-py2.7.exe)
+### Pywin32 Python Extension 
+
+(pywin32-221.win32-py2.7.exe)
 
 This component is optional, but allows for parallel builds (which increase the build speed by a great factor).
 
